@@ -4,7 +4,7 @@ type: software
 title: "Labor Market Signals and Monthly Stock Return Prediction"
 authors:
   - family-names: "Xu"
-version: "1.0.0"
+version: "1.1.0"
 license: MIT
 abstract: "Python software for estimating monthly stock return models with labor market predictors and evaluating forecasts using paired moving-block resampling."
 keywords:

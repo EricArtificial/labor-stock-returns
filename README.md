@@ -4,12 +4,12 @@ This software fits expanding-window stock return models and evaluates forecast e
 
 ## Run
 
-Supply your own prepared stock-month panel. Data and results are excluded. Use Python 3 and a new output directory for every run.
+The [prepared stock-month panel](data/prepared.csv) and [original results](results/run1/) are included. Run the following commands from the repository root with Python 3. Use a new output directory for each run.
 
 ```sh
 python3 -m pip install -r requirements.txt
 export VECLIB_MAXIMUM_THREADS=1
-python3 fit.py outputs/run1 /path/to/prepared.csv &&
+python3 fit.py outputs/run1 data/prepared.csv &&
 python3 stats.py outputs/run1
 ```
 
@@ -25,8 +25,8 @@ The first script writes sample counts, selected penalties, forecasts and state e
 
 ## Citation
 
-Xu (2026). *Labor Market Signals and Monthly Stock Return Prediction* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25243370
+Xu (2026). *Labor Market Signals and Monthly Stock Return Prediction* (Version 1.1.0) [Computer software and data]. Zenodo. [All versions](https://doi.org/10.5281/zenodo.25243369).
 
 See [CITATION.cff](CITATION.cff) for machine-readable metadata.
 
-Released under the [MIT License](LICENSE).
+The [MIT License](LICENSE) covers the software. It does not grant rights to third-party data.
