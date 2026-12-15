@@ -25,6 +25,8 @@ The first script writes sample counts, selected penalties, forecasts and state e
 
 ## Citation
 
-Xu (2026). *Labor Market Signals and Monthly Stock Return Prediction* (Version 1.0.0) [Computer software]. See [CITATION.cff](CITATION.cff) for machine-readable metadata.
+Xu (2026). *Labor Market Signals and Monthly Stock Return Prediction* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25243370
+
+See [CITATION.cff](CITATION.cff) for machine-readable metadata.
 
 Released under the [MIT License](LICENSE).
