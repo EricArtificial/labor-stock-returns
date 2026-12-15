@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived version."
+type: software
+title: "Labor Market Signals and Monthly Stock Return Prediction"
+authors:
+  - family-names: "Xu"
+version: "1.0.0"
+license: MIT
+abstract: "Python software for estimating monthly stock return models with labor market predictors and evaluating forecasts using paired moving-block resampling."
+keywords:
+  - stock returns
+  - labor markets
+  - moving-block bootstrap
